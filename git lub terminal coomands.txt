@@ -1,0 +1,14 @@
+PS C:\Users\ssnre\Documents\sec09> git init
+Reinitialized existing Git repository in C:/Users/ssnre/Documents/sec09/.git/
+PS C:\Users\ssnre\Documents\sec09> git config --global user.name "geethika_sathi"
+PS C:\Users\ssnre\Documents\sec09> gi
+                                      
+PS C:\Users\ssnre\Documents\sec09> git config--global user.name
+git: 'config--global' is not a git command. See 'git --help'.
+PS C:\Users\ssnre\Documents\sec09> git config --global user.name
+geethika_sathi
+PS C:\Users\ssnre\Documents\sec09> git config --global user.email "2400032134@kluniversity.in"
+PS C:\Users\ssnre\Documents\sec09> git config --global user.email
+2400032134@kluniversity.in
+PS C:\Users\ssnre\Documents\sec09> git remote add origin https://gitlab.com/geethika_sathi/fullstacks09.git
+PS C:\Users\ssnre\Documents\sec09> 
